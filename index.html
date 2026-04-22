@@ -1,0 +1,2527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piping Design &amp; Engineering Services | Expert Piping Hub | TMD</title>
+  <meta name="description"
+    content="Precision piping design and engineering for EPC firms, OEMs, and PMC contractors in USA, UK, Canada, and Australia. 3D modeling, P&amp;ID development, pipe stress analysis, ASME B31.3 compliant." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tesla Mechanical Designs" />
+  <meta name="theme-color" content="#002045" />
+  <link rel="canonical" href="https://piping.teslamechanicaldesigns.com/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://www.teslamechanicaldesigns.com/favicon.png" />
+  <link rel="apple-touch-icon" href="https://www.teslamechanicaldesigns.com/favicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tesla Mechanical Designs" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Piping Design &amp; Engineering Services | Expert Piping Hub | TMD" />
+  <meta property="og:description"
+    content="Comprehensive piping engineering for EPC firms, OEMs, and PMC contractors worldwide. 3D design, P&amp;ID development, pipe stress analysis — ASME B31.3 &amp; API compliant." />
+  <meta property="og:url" content="https://piping.teslamechanicaldesigns.com/" />
+  <meta property="og:image" content="https://piping.teslamechanicaldesigns.com/images/hero_piping_3d.png" />
+  <meta property="og:image:alt" content="Industrial 3D piping system CAD model - Piping Engineering Services by Tesla Mechanical Designs" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@teslamechd" />
+  <meta name="twitter:creator" content="@teslamechd" />
+  <meta name="twitter:title" content="Piping Design &amp; Engineering Services | Expert Piping Hub" />
+  <meta name="twitter:description"
+    content="Comprehensive piping engineering for EPC firms &amp; OEMs. 3D modeling, P&amp;ID, pipe stress analysis. ASME B31.3 compliant. Serving USA, UK, Canada, Australia." />
+  <meta name="twitter:image" content="https://piping.teslamechanicaldesigns.com/images/hero_piping_3d.png" />
+  <meta name="twitter:image:alt" content="3D piping system CAD model by Tesla Mechanical Designs" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Piping Design &amp; Engineering Services",
+    "alternateName": "TMD Piping Engineering Hub",
+    "description": "Precision piping design and engineering for EPC, OEM, and PMC companies worldwide. Services include 3D piping design, pipe stress analysis, P&amp;ID development, and technical documentation.",
+    "url": "https://piping.teslamechanicaldesigns.com/",
+    "logo": "https://www.teslamechanicaldesigns.com/favicon.png",
+    "image": "https://piping.teslamechanicaldesigns.com/images/hero_piping_3d.png",
+    "telephone": "+15106803390",
+    "sameAs": [
+      "https://www.linkedin.com/company/tesla-mechanical-designs",
+      "https://x.com/@teslamechd",
+      "https://www.instagram.com/teslamechanicaldesigns/",
+      "https://www.facebook.com/teslamechanicaldesigns/"
+    ],
+    "areaServed": ["USA", "UK", "Canada", "Australia", "Europe"],
+    "serviceType": [
+      "3D Piping Design",
+      "Pipe Stress Analysis",
+      "P&amp;ID Development",
+      "Piping Isometrics",
+      "Piping Support Design",
+      "As-Built Documentation"
+    ],
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Tesla Mechanical Designs",
+      "url": "https://www.teslamechanicaldesigns.com"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Material Symbols -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+
+  <style>
+    /* ===========================
+       CSS RESET & ROOT VARIABLES
+    =========================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --primary: #002045;
+      --primary-mid: #1A365D;
+      --primary-light: #2D476F;
+      --secondary: #4A5568;
+      --accent-orange: #ED8936;
+      --accent-cyan: #00B5D8;
+      --bg-white: #FFFFFF;
+      --bg-surface: #F7FAFC;
+      --bg-surface-alt: #EFF3F8;
+      --grid-line: #E2E8F0;
+      --text-dark: #1a1c1e;
+      --text-mid: #43474e;
+      --text-light: #74777f;
+      --font-heading: 'Inter', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --font-label: 'Space Grotesk', sans-serif;
+      --max-w: 1280px;
+      --section-py: 80px;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.12);
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-dark);
+      background: var(--bg-white);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* ===========================
+       UTILITY CLASSES
+    =========================== */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .section-py {
+      padding-top: var(--section-py);
+      padding-bottom: var(--section-py);
+    }
+
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    .dot-bg {
+      background-image: radial-gradient(var(--grid-line) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    .label-tag {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border: 1px solid var(--grid-line);
+      background: var(--bg-white);
+      color: var(--secondary);
+    }
+
+    .section-heading {
+      font-family: var(--font-heading);
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .accent-bar {
+      width: 56px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-orange), var(--accent-cyan));
+      border-radius: 2px;
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #fff;
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 32px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-mid);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-orange {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-orange);
+      color: #fff;
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 32px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-orange:hover {
+      background: #d97706;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--primary);
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 15px 31px;
+      border: 1.5px solid var(--primary-mid);
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-ghost:hover {
+      background: var(--bg-surface);
+      transform: translateY(-1px);
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+      line-height: 1;
+    }
+
+    /* ===========================
+       TOP UTILITY BAR
+    =========================== */
+    .utility-bar {
+      background: var(--primary);
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .utility-bar .inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .utility-bar a {
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.65);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+
+    .utility-bar a:hover {
+      color: #fff;
+    }
+
+    .utility-bar .phones {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .utility-bar .phones a {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .utility-bar .phones a:hover {
+      color: var(--accent-cyan);
+    }
+
+    /* ===========================
+       STICKY HEADER / NAV
+    =========================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--grid-line);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 24px;
+    }
+
+    .nav-logo {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-decoration: none;
+    }
+
+    .nav-logo .brand-name {
+      font-family: var(--font-heading);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .nav-logo .brand-sub {
+      font-family: var(--font-label);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      line-height: 1;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-mid);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+      background: var(--bg-surface);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--primary);
+      padding: 4px;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 20, 45, 0.98);
+      z-index: 9999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a,
+    .mobile-menu button {
+      font-family: var(--font-label);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      transition: var(--transition);
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--accent-orange);
+    }
+
+    .mobile-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      color: #fff;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 32px;
+      line-height: 1;
+    }
+
+    /* ===========================
+       HERO SECTION
+    =========================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: var(--primary);
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-bg-image {
+      position: absolute;
+      inset: 0;
+      background-image: url('images/hero_piping_3d.png');
+      background-size: cover;
+      background-position: center right;
+      opacity: 0.18;
+      mix-blend-mode: luminosity;
+    }
+
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+
+    .hero-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(0, 32, 69, 0.97) 0%, rgba(26, 54, 93, 0.85) 50%, rgba(0, 32, 69, 0.6) 100%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 10;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      padding-top: 40px;
+      padding-bottom: 60px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      border: 1px solid rgba(0, 181, 216, 0.4);
+      background: rgba(0, 181, 216, 0.08);
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge .dot {
+      width: 6px;
+      height: 6px;
+      background: var(--accent-cyan);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(0.8);
+      }
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(32px, 5vw, 56px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 .highlight {
+      color: var(--accent-orange);
+    }
+
+    .hero-desc {
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 40px;
+      max-width: 560px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .stat-item {}
+
+    .stat-number {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1;
+      display: block;
+    }
+
+    .stat-label {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.45);
+      margin-top: 4px;
+      display: block;
+    }
+
+    .stat-accent {
+      color: var(--accent-cyan);
+    }
+
+    /* Hero right panel */
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-visual-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-visual-card img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.9) saturate(1.1);
+    }
+
+    .hero-tag-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(0deg, rgba(0, 20, 45, 0.92) 0%, transparent 100%);
+      padding: 32px 24px 20px;
+    }
+
+    .code-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--accent-cyan);
+      background: rgba(0, 181, 216, 0.1);
+      border: 1px solid rgba(0, 181, 216, 0.3);
+      padding: 4px 10px;
+      border-radius: 3px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+
+    .hero-corner {
+      position: absolute;
+      top: -12px;
+      right: -12px;
+      background: var(--accent-orange);
+      color: #fff;
+      font-family: var(--font-label);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* ===========================
+       STANDARDS STRIP
+    =========================== */
+    .standards-strip {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--grid-line);
+      border-bottom: 1px solid var(--grid-line);
+      padding: 20px 0;
+      overflow: hidden;
+    }
+
+    .standards-track {
+      display: flex;
+      gap: 0;
+      width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+
+    .standards-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .std-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 32px;
+      border-right: 1px solid var(--grid-line);
+      white-space: nowrap;
+    }
+
+    .std-pill .std-icon {
+      font-size: 16px;
+      color: var(--accent-orange);
+    }
+
+    .std-pill .std-text {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--primary-mid);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ===========================
+       SERVICES SECTION (TABBED)
+    =========================== */
+    .services-section {
+      background: var(--bg-white);
+    }
+
+    .services-tabs {
+      display: flex;
+      gap: 0;
+      border: 1px solid var(--grid-line);
+      border-radius: var(--radius-md) var(--radius-md) 0 0;
+      overflow: hidden;
+      margin-bottom: 0;
+    }
+
+    .tab-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 24px;
+      background: var(--bg-surface);
+      border: none;
+      border-right: 1px solid var(--grid-line);
+      color: var(--text-light);
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: left;
+    }
+
+    .tab-btn:last-child {
+      border-right: none;
+    }
+
+    .tab-btn:hover {
+      background: var(--bg-white);
+      color: var(--primary);
+    }
+
+    .tab-btn.active {
+      background: var(--bg-white);
+      color: var(--primary);
+      border-bottom: 3px solid var(--accent-orange);
+      padding-bottom: 17px;
+    }
+
+    .tab-btn .tab-icon {
+      font-size: 20px;
+      color: var(--accent-cyan);
+    }
+
+    .tab-panel {
+      display: none;
+      border: 1px solid var(--grid-line);
+      border-top: none;
+      border-radius: 0 0 var(--radius-md) var(--radius-md);
+      overflow: hidden;
+    }
+
+    .tab-panel.active {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .tab-content-left {
+      padding: 48px;
+      background: var(--bg-white);
+    }
+
+    .tab-content-right {
+      background: var(--bg-surface);
+      border-left: 1px solid var(--grid-line);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .service-tag {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 3px;
+      margin-bottom: 16px;
+    }
+
+    .service-tag.orange {
+      background: rgba(237, 137, 54, 0.12);
+      color: var(--accent-orange);
+      border: 1px solid rgba(237, 137, 54, 0.3);
+    }
+
+    .service-tag.cyan {
+      background: rgba(0, 181, 216, 0.12);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(0, 181, 216, 0.3);
+    }
+
+    .service-tag.blue {
+      background: rgba(0, 32, 69, 0.08);
+      color: var(--primary);
+      border: 1px solid rgba(0, 32, 69, 0.2);
+    }
+
+    .tab-content-left h3 {
+      font-family: var(--font-heading);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+
+    .tab-content-left p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text-mid);
+      margin-bottom: 28px;
+    }
+
+    .service-feature-item {
+      background: var(--bg-white);
+      border: 1px solid var(--grid-line);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: var(--transition);
+    }
+
+    .service-feature-item:hover {
+      border-color: var(--accent-cyan);
+      box-shadow: var(--shadow-sm);
+      transform: translateX(4px);
+    }
+
+    .service-feature-item .sfi-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--bg-surface-alt);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      flex-shrink: 0;
+      font-size: 18px;
+    }
+
+    .service-feature-item h4 {
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      margin-bottom: 3px;
+    }
+
+    .service-feature-item p {
+      font-size: 12.5px;
+      color: var(--text-light);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .tab-img-wrap {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--grid-line);
+      margin-top: 24px;
+    }
+
+    .tab-img-wrap img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ===========================
+       WHY CHOOSE US
+    =========================== */
+    .why-section {
+      background: var(--bg-surface);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .why-card {
+      background: var(--bg-white);
+      border: 1px solid var(--grid-line);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent-orange), var(--accent-cyan));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .why-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .why-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .why-card .why-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--bg-surface);
+      border: 1px solid var(--grid-line);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 24px;
+      margin-bottom: 24px;
+      transition: var(--transition);
+    }
+
+    .why-card:hover .why-icon {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .why-card h3 {
+      font-family: var(--font-heading);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+
+    .why-card p {
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.65;
+    }
+
+    /* ===========================
+       VIDEO SECTION
+    =========================== */
+    .video-section {
+      background: var(--primary);
+    }
+
+    .video-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .video-left h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .video-left h2 span {
+      color: var(--accent-orange);
+    }
+
+    .video-left p {
+      font-size: 15px;
+      line-height: 1.75;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 36px;
+    }
+
+    .video-checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .video-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-label);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .video-checklist li span.material-symbols-outlined {
+      color: var(--accent-cyan);
+      font-size: 20px;
+    }
+
+    .video-right .video-frame {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.04);
+      aspect-ratio: 16/9;
+    }
+
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .video-play-btn {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 20, 45, 0.4);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .video-play-btn:hover {
+      background: rgba(0, 20, 45, 0.2);
+    }
+
+    .play-icon {
+      width: 72px;
+      height: 72px;
+      background: var(--accent-orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .play-icon .material-symbols-outlined {
+      font-size: 32px;
+      color: #fff;
+    }
+
+    .video-play-btn:hover .play-icon {
+      transform: scale(1.1);
+      background: #d97706;
+    }
+
+    /* Animated SVG Fallback (if no video) */
+    .video-animated-fallback {
+      width: 100%;
+      aspect-ratio: 16/9;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* ===========================
+       CAPABILITIES TICKER
+    =========================== */
+    .capabilities-section {
+      background: var(--bg-white);
+    }
+
+    .cap-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+      margin-bottom: 48px;
+    }
+
+    .cap-intro-right p {
+      font-size: 15px;
+      color: var(--text-mid);
+      line-height: 1.7;
+    }
+
+    .cap-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .cap-chip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-mid);
+      background: var(--bg-surface);
+      border: 1px solid var(--grid-line);
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .cap-chip:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .cap-chip .dot {
+      width: 5px;
+      height: 5px;
+      background: var(--accent-orange);
+      border-radius: 50%;
+    }
+
+    /* ===========================
+       INDUSTRIES SECTION
+    =========================== */
+    .industries-section {
+      background: var(--bg-surface);
+    }
+
+    .industry-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .industry-card {
+      background: var(--bg-white);
+      border: 1px solid var(--grid-line);
+      border-radius: var(--radius-md);
+      padding: 28px 20px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .industry-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-cyan);
+      transform: translateY(-3px);
+    }
+
+    .industry-card .ind-icon {
+      font-size: 36px;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .industry-card h4 {
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .industry-card p {
+      font-size: 12px;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    /* ===========================
+       CTA SECTION (replaces form)
+    =========================== */
+    .cta-section {
+      background: var(--bg-white);
+    }
+
+    .cta-inner {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 60%, #2D476F 100%);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 48px;
+      align-items: center;
+      padding: 64px;
+    }
+
+    .cta-inner .dot-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+    }
+
+    .cta-tag {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-orange);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .cta-inner h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(24px, 3.5vw, 38px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .cta-inner p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.65);
+      max-width: 520px;
+    }
+
+    .cta-trust-badges {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .trust-badge .material-symbols-outlined {
+      color: var(--accent-cyan);
+      font-size: 18px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+      flex-shrink: 0;
+    }
+
+    .cta-note {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      text-align: center;
+      margin-top: 4px;
+    }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    .site-footer {
+      background: #0a0f1a;
+      padding: 56px 0 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 64px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand .brand-name {
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .footer-brand .brand-sub {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      margin-bottom: 16px;
+    }
+
+    .footer-brand p {
+      font-size: 13px;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.45);
+      margin-bottom: 20px;
+    }
+
+    .footer-phones span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.35);
+      margin-bottom: 6px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .social-link {
+      width: 34px;
+      height: 34px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.4);
+      text-decoration: none;
+      font-size: 16px;
+      transition: var(--transition);
+    }
+
+    .social-link:hover {
+      background: var(--accent-cyan);
+      color: #fff;
+      border-color: var(--accent-cyan);
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col ul li a {
+      font-family: var(--font-body);
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.4);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-col ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-bottom p {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.2);
+    }
+
+    .footer-bottom a {
+      color: rgba(255, 255, 255, 0.3);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-bottom a:hover {
+      color: var(--accent-orange);
+    }
+
+    /* Floating CTA button */
+    .floating-cta {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      z-index: 990;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent-orange);
+      color: #fff;
+      font-family: var(--font-label);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 14px 22px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(237, 137, 54, 0.35);
+      transition: var(--transition);
+      animation: floatBob 3s ease-in-out infinite;
+    }
+
+    @keyframes floatBob {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    .floating-cta:hover {
+      background: #d97706;
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 12px 32px rgba(237, 137, 54, 0.45);
+    }
+
+    .floating-cta .material-symbols-outlined {
+      font-size: 18px;
+    }
+
+    /* ===========================
+       RESPONSIVE
+    =========================== */
+    @media (max-width: 1100px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-right {
+        display: none;
+      }
+
+      .video-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cta-inner {
+        grid-template-columns: 1fr;
+        padding: 40px;
+      }
+
+      .cta-buttons {
+        flex-direction: row;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --section-py: 56px;
+      }
+
+      .container {
+        padding: 0 20px;
+      }
+
+      .nav-links,
+      .nav-cta .btn-primary {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .tab-panel.active {
+        grid-template-columns: 1fr;
+      }
+
+      .tab-content-right {
+        border-left: none;
+        border-top: 1px solid var(--grid-line);
+      }
+
+      .services-tabs {
+        flex-direction: column;
+      }
+
+      .tab-btn {
+        border-right: none;
+        border-bottom: 1px solid var(--grid-line);
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cap-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-stats {
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .cta-inner {
+        padding: 32px 24px;
+      }
+
+      .floating-cta span:not(.material-symbols-outlined) {
+        display: none;
+      }
+
+      .floating-cta {
+        padding: 14px;
+        border-radius: 50%;
+      }
+
+      .utility-bar .phones {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===========================
+       UTILITY BAR
+  =========================== -->
+  <div class="utility-bar">
+    <div class="container">
+      <div class="inner">
+        <a href="https://www.teslamechanicaldesigns.com" target="_blank" rel="noopener noreferrer"
+          title="Back to Tesla Mechanical Designs Main Website">
+          <span class="material-symbols-outlined" style="font-size:14px;">arrow_back</span>
+          Back to Tesla Mechanical Designs
+        </a>
+        <div class="phones">
+          <span>🇺🇸 +1 510 680 3390</span>
+          <span>🇬🇧 +44 33 3011 9045</span>
+          <span>🇦🇺 +61 48 999 7117</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===========================
+       HEADER / NAV
+  =========================== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="/" class="nav-logo">
+          <span class="brand-name">Piping Engineering</span>
+          <span class="brand-sub">Expert Hub · TMD</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#standards">Standards</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">&times;</button>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#why-us" class="mobile-link">Why Us</a>
+    <a href="#capabilities" class="mobile-link">Capabilities</a>
+    <a href="#industries" class="mobile-link">Industries</a>
+  </div>
+
+  <!-- ===========================
+       HERO
+  =========================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-image"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-gradient"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Left Text -->
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Industrial Engineering Division
+          </div>
+          <h1>
+            Precision <span class="highlight">Piping Design</span><br />& Engineering Solutions
+          </h1>
+          <p class="hero-desc">
+            Comprehensive piping engineering for EPC firms, OEMs, and PMC contractors across the USA, UK, Canada, and
+            Australia. From advanced 3D modeling to pipe stress analysis — engineered for zero-compromise
+            reliability.
+          </p>
+          <div class="hero-cta-group">
+            <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener"
+              class="btn-orange">
+              <span class="material-symbols-outlined" style="font-size:16px;">engineering</span>
+              Request Engineering Consultation
+            </a>
+            <a href="https://www.teslamechanicaldesigns.com/piping-design-and-engineering-services.php"
+              class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,0.3);">
+              Explore Services
+              <span class="material-symbols-outlined" style="font-size:16px;">south</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number stat-accent">6+</span>
+              <span class="stat-label">Continents Served</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" style="color:#fff;">ASME</span>
+              <span class="stat-label">B31 Series Compliance</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" style="color:var(--accent-orange);">6+</span>
+              <span class="stat-label">Industries Served</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number stat-accent">ISO</span>
+              <span class="stat-label">9001:2015 Workflows</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card -->
+        <div class="hero-right">
+          <div class="hero-visual-card">
+            <span class="hero-corner">ASME B31.3 Compliant</span>
+            <img src="images/hero_piping_3d.png"
+              alt="Industrial 3D piping system CAD model - complex pipe routing in a petrochemical plant"
+              title="3D Piping Design &amp; Layout — Tesla Mechanical Designs"
+              loading="eager"
+              fetchpriority="high"
+              width="640" height="420" />
+            <div class="hero-tag-overlay">
+              <span class="code-badge">ASME B31.3</span>
+              <span class="code-badge">API 570</span>
+              <span class="code-badge">EN 13480</span>
+              <span class="code-badge">PED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       STANDARDS MARQUEE STRIP
+  =========================== -->
+  <div class="standards-strip" id="standards">
+    <div class="standards-track">
+      <!-- Repeated twice for seamless loop -->
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.1 · Power Piping</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.3 · Process Piping</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.4 · Pipeline Transportation</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.8 · Gas Transmission</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">EN
+          13480 · Metallic Industrial Piping</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">API
+          570 · Piping Inspection</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">PED ·
+          Pressure Equipment Directive</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ISA
+          S5.1 · P&amp;ID Standards</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ISO
+          10628 · Flow Diagrams</span></div>
+      <!-- Clone for seamless loop -->
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.1 · Power Piping</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.3 · Process Piping</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.4 · Pipeline Transportation</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ASME
+          B31.8 · Gas Transmission</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">EN
+          13480 · Metallic Industrial Piping</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">API
+          570 · Piping Inspection</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">PED ·
+          Pressure Equipment Directive</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ISA
+          S5.1 · P&amp;ID Standards</span></div>
+      <div class="std-pill"><span class="std-icon material-symbols-outlined">verified</span><span class="std-text">ISO
+          10628 · Flow Diagrams</span></div>
+    </div>
+  </div>
+
+  <!-- ===========================
+       SERVICES SECTION (TABBED)
+  =========================== -->
+  <section class="services-section section-py" id="services">
+    <div class="container">
+      <div style="margin-bottom: 48px;">
+        <span class="label-tag">Core Service Offerings</span>
+        <h2 class="section-heading" style="margin-top: 14px;">End-to-End Piping Engineering Services</h2>
+        <div class="accent-bar"></div>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.7;max-width:620px;">
+          Our engineering team delivers everything from initial routing concepts through to fabrication-ready
+          documentation packages — all in strict compliance with applicable international codes.
+        </p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="services-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="tab1" role="tab" aria-selected="true" id="tab1-btn">
+          <span class="tab-icon material-symbols-outlined">architecture</span>
+          Design &amp; 3D Modeling
+        </button>
+        <button class="tab-btn" data-tab="tab2" role="tab" aria-selected="false" id="tab2-btn">
+          <span class="tab-icon material-symbols-outlined">description</span>
+          Technical Documentation
+        </button>
+        <button class="tab-btn" data-tab="tab3" role="tab" aria-selected="false" id="tab3-btn">
+          <span class="tab-icon material-symbols-outlined">analytics</span>
+          Engineering Analysis
+        </button>
+      </div>
+
+      <!-- Tab 1: Design & Modeling -->
+      <div class="tab-panel active" id="tab1" role="tabpanel">
+        <div class="tab-content-left">
+          <span class="service-tag orange">Design &amp; Modeling</span>
+          <h3>Intelligent 3D Piping Design &amp; Layout</h3>
+          <p>Our experts create detailed, accurate piping layouts using advanced 3D modeling techniques that optimize
+            space utilization, clash detection, and overall system performance — built from the ground up for
+            constructability and operability.</p>
+          <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener"
+            class="btn-primary" style="margin-top: 8px;">
+            Discuss Your Project
+            <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span>
+          </a>
+        </div>
+        <div class="tab-content-right">
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">grid_on</span></div>
+            <div>
+              <h4>3D Piping Design &amp; Layout</h4>
+              <p>Complete spatial arrangement of piping systems with clash detection and interference management for
+                optimal plant configuration.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">support</span></div>
+            <div>
+              <h4>Piping Support Design &amp; Engineering</h4>
+              <p>Designing standard and special pipe supports — hangers, guides, anchors, spring supports — based on
+                stress analysis and structural requirements.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">scanner</span></div>
+            <div>
+              <h4>As-Built 3D Documentation</h4>
+              <p>Precise documentation of existing installations, creating accurate digital models from field
+                measurements and laser scan data.</p>
+            </div>
+          </div>
+          <div class="tab-img-wrap">
+            <img src="images/hero_piping_3d.png"
+              alt="3D piping design and layout model showing complex pipe routing and clash detection"
+              title="3D Piping Design Services — ASME Compliant"
+              loading="lazy"
+              width="560" height="360" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Technical Documentation -->
+      <div class="tab-panel" id="tab2" role="tabpanel">
+        <div class="tab-content-left">
+          <span class="service-tag cyan">Technical Documentation</span>
+          <h3>Fabrication-Ready Documentation Packages</h3>
+          <p>We deliver comprehensive documentation packages that facilitate seamless fabrication, installation, and
+            maintenance. Every deliverable is structured for direct use by fabrication shops and field construction
+            teams.</p>
+          <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener"
+            class="btn-primary" style="margin-top: 8px;">
+            Request Sample Deliverable
+            <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span>
+          </a>
+        </div>
+        <div class="tab-content-right">
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">schema</span></div>
+            <div>
+              <h4>P&amp;ID Development</h4>
+              <p>Creating the essential schematic foundation for your piping system per applicable standards including
+                ISA S5.1 and ISO 10628.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">straighten</span></div>
+            <div>
+              <h4>Piping Isometrics &amp; Orthographics</h4>
+              <p>Detailed fabrication-ready drawings with comprehensive dimensioning, material specifications, and
+                complete Bill of Materials (BOM).</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">inventory_2</span></div>
+            <div>
+              <h4>Spool Drawings, BOM &amp; MTO</h4>
+              <p>Prefabrication documentation with weld details, material callouts, assembly instructions, and accurate
+                quantity takeoffs for cost control.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">tune</span></div>
+            <div>
+              <h4>Material Specs &amp; Nozzle Datasheets</h4>
+              <p>Custom piping material specifications and detailed nozzle documentation tailored to operational
+                conditions and regulatory requirements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Engineering Analysis -->
+      <div class="tab-panel" id="tab3" role="tabpanel">
+        <div class="tab-content-left">
+          <span class="service-tag blue">Engineering Analysis</span>
+          <h3>Rigorous Pipe Stress Analysis &amp; Flexibility Studies</h3>
+          <p>Our analytical services ensure your piping systems operate safely and efficiently under all anticipated
+            conditions. Using industry-leading tools, we verify structural integrity and regulatory
+            compliance at every stage.</p>
+          <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener"
+            class="btn-primary" style="margin-top: 8px;">
+            Get Stress Analysis Quote
+            <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span>
+          </a>
+        </div>
+        <div class="tab-content-right">
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">monitor_heart</span></div>
+            <div>
+              <h4>Pipe Stress Analysis</h4>
+              <p>Comprehensive evaluation of thermal, weight, pressure, and dynamic loads to ensure system integrity and
+                full regulatory compliance.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">expand</span></div>
+            <div>
+              <h4>Piping Flexibility Studies</h4>
+              <p>Analysis of piping movement and expansion to prevent excessive stresses and optimize system performance
+                throughout full operational ranges.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">engineering</span></div>
+            <div>
+              <h4>Custom Support Design</h4>
+              <p>Engineered support solutions addressing unique loading conditions, space constraints, and structural
+                interfaces specific to your project.</p>
+            </div>
+          </div>
+          <div class="service-feature-item">
+            <div class="sfi-icon"><span class="material-symbols-outlined">science</span></div>
+            <div>
+              <h4>Material Selection Optimization</h4>
+              <p>Selecting appropriate materials based on process conditions, corrosion requirements, cost, and
+                compliance with ASME, ASTM, and EN standards.</p>
+            </div>
+          </div>
+          <div class="tab-img-wrap">
+            <img src="images/stress_analysis_visual.png"
+              alt="Pipe stress analysis visualization showing thermal and pressure load distribution"
+              title="Pipe Stress Analysis &amp; Flexibility Studies — ASME B31.3"
+              loading="lazy"
+              width="560" height="360" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       WHY CHOOSE US
+  =========================== -->
+  <section class="why-section section-py" id="why-us">
+    <div class="container">
+      <div style="margin-bottom:48px;">
+        <span class="label-tag">Why Choose Our Piping Services</span>
+        <h2 class="section-heading" style="margin-top:14px;">Why Choose Our Piping Engineering Services?</h2>
+        <div class="accent-bar"></div>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.7;max-width:640px;">
+          We guarantee quality deliverables through our rich experience designing piping systems across multiple
+          industries — all while adhering to international codes and standards.
+        </p>
+      </div>
+
+      <!-- Row 1: 3 cards -->
+      <div class="why-grid" style="margin-bottom:24px;">
+        <div class="why-card">
+          <div class="why-icon"><span class="material-symbols-outlined">verified_user</span></div>
+          <h3>Code-Compliant Designs</h3>
+          <p>All solutions strictly adhere to international standards including the ASME B31 series, BS EN standards,
+            and Shell DEP specifications — without exception.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><span class="material-symbols-outlined">merge</span></div>
+          <h3>Multidisciplinary Expertise</h3>
+          <p>Seamless integration with process, mechanical, and structural engineering disciplines to eliminate
+            interferences before they become costly field issues.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><span class="material-symbols-outlined">transform</span></div>
+          <h3>CAD Conversion Capability</h3>
+          <p>Full conversion of existing design data, scanned drawings, or PDFs into accurate, workable 3D models and
+            up-to-date documentation packages.</p>
+        </div>
+      </div>
+
+      <!-- Row 2: 2 cards centred -->
+      <div class="why-grid" style="grid-template-columns:repeat(2,1fr);max-width:860px;margin:0 auto;">
+        <div class="why-card">
+          <div class="why-icon"><span class="material-symbols-outlined">precision_manufacturing</span></div>
+          <h3>Advanced Technology</h3>
+          <p>Utilising industry-leading software for design, modeling, and analysis — including CAESAR II for pipe
+            stress and best-in-class 3D CAD platforms — to deliver fast, accurate results.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><span class="material-symbols-outlined">public</span></div>
+          <h3>Proven Track Record</h3>
+          <p>Successfully delivered piping engineering projects across six continents and multiple industries — from oil
+            &amp; gas to pharmaceutical, energy, and municipal sectors.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===========================
+       VIDEO SECTION
+  =========================== -->
+  <section class="video-section section-py" id="overview-video">
+    <div class="container">
+      <div class="video-inner">
+        <div class="video-left">
+          <span
+            style="font-family:var(--font-label);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-cyan);display:block;margin-bottom:16px;">Engineering
+            Excellence in Motion</span>
+          <h2>How We Deliver <span>Precision Piping</span> Projects</h2>
+          <p>From initial routing concepts through to fabrication-ready deliverables — our structured engineering
+            workflow ensures zero-compromise quality at every milestone. Watch how our team approaches complex
+            industrial piping challenges.</p>
+          <ul class="video-checklist">
+            <li><span class="material-symbols-outlined">check_circle</span> Requirements review &amp; scope definition
+            </li>
+            <li><span class="material-symbols-outlined">check_circle</span> 3D model development with clash detection
+            </li>
+            <li><span class="material-symbols-outlined">check_circle</span> Pipe stress analysis &amp; code compliance
+              verification</li>
+            <li><span class="material-symbols-outlined">check_circle</span> Fabrication documentation extraction &amp;
+              QA</li>
+          </ul>
+          <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener"
+            class="btn-orange">
+            Start Your Project
+            <span class="material-symbols-outlined" style="font-size:16px;">east</span>
+          </a>
+        </div>
+        <div class="video-right">
+          <div class="video-frame">
+            <!-- Animated SVG representing the piping engineering workflow -->
+            <svg width="100%" height="100%" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg"
+              style="background:#050e1f;">
+              <defs>
+                <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" style="stop-color:#00B5D8;stop-opacity:0.9" />
+                  <stop offset="100%" style="stop-color:#ED8936;stop-opacity:0.9" />
+                </linearGradient>
+                <linearGradient id="pipeGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#ED8936;stop-opacity:0.9" />
+                  <stop offset="100%" style="stop-color:#00B5D8;stop-opacity:0.9" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="3" result="coloredBlur" />
+                  <feMerge>
+                    <feMergeNode in="coloredBlur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+                <!-- Flow particle for horizontal pipes -->
+                <circle id="flowDot" r="4" fill="var(--accent-cyan)" filter="url(#glow)" />
+              </defs>
+
+              <!-- Grid Background -->
+              <pattern id="miniGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+              </pattern>
+              <rect width="640" height="360" fill="url(#miniGrid)" />
+
+              <!-- Title Label -->
+              <text x="32" y="36" font-family="JetBrains Mono, monospace" font-size="10" fill="rgba(255,255,255,0.3)"
+                letter-spacing="2">PIPING SYSTEM — ISOMETRIC VIEW</text>
+              <text x="32" y="52" font-family="JetBrains Mono, monospace" font-size="9" fill="rgba(0,181,216,0.6)">REV
+                3.1 | ASME B31.3 COMPLIANT</text>
+
+              <!-- === PIPE NETWORK === -->
+
+              <!-- Horizontal main header pipe -->
+              <rect x="80" y="100" width="480" height="16" rx="3" fill="#1a365d" stroke="#2d5a8e" stroke-width="1.5" />
+              <rect x="80" y="103" width="480" height="4" rx="2" fill="url(#pipeGrad)" opacity="0.5" />
+
+              <!-- Vertical drops -->
+              <rect x="140" y="115" width="14" height="100" rx="3" fill="#1a365d" stroke="#2d5a8e" stroke-width="1.5" />
+              <rect x="143" y="115" width="4" height="100" rx="2" fill="url(#pipeGrad2)" opacity="0.4" />
+
+              <rect x="260" y="115" width="14" height="80" rx="3" fill="#1a365d" stroke="#2d5a8e" stroke-width="1.5" />
+              <rect x="263" y="115" width="4" height="80" rx="2" fill="url(#pipeGrad2)" opacity="0.4" />
+
+              <rect x="380" y="115" width="14" height="120" rx="3" fill="#1a365d" stroke="#2d5a8e" stroke-width="1.5" />
+              <rect x="383" y="115" width="4" height="120" rx="2" fill="url(#pipeGrad2)" opacity="0.4" />
+
+              <rect x="500" y="115" width="14" height="60" rx="3" fill="#1a365d" stroke="#2d5a8e" stroke-width="1.5" />
+              <rect x="503" y="115" width="4" height="60" rx="2" fill="url(#pipeGrad2)" opacity="0.4" />
+
+              <!-- Secondary horizontal pipes (sub-header) -->
+              <rect x="140" y="215" width="255" height="12" rx="3" fill="#1a365d" stroke="#2d5a8e" stroke-width="1.5" />
+              <rect x="140" y="218" width="255" height="3" rx="2" fill="url(#pipeGrad)" opacity="0.35" />
+
+              <!-- Valves (circles on vertical drops) -->
+              <!-- Valve 1 -->
+              <circle cx="147" cy="180" r="10" fill="#0a1628" stroke="#00B5D8" stroke-width="1.5" />
+              <line x1="137" y1="180" x2="157" y2="180" stroke="#00B5D8" stroke-width="2" />
+              <line x1="147" y1="170" x2="147" y2="190" stroke="#00B5D8" stroke-width="2" />
+              <!-- Valve 2 -->
+              <circle cx="267" cy="165" r="10" fill="#0a1628" stroke="#ED8936" stroke-width="1.5" />
+              <line x1="257" y1="165" x2="277" y2="165" stroke="#ED8936" stroke-width="2" />
+              <line x1="267" y1="155" x2="267" y2="175" stroke="#ED8936" stroke-width="2" />
+              <!-- Valve 3 -->
+              <circle cx="387" cy="195" r="10" fill="#0a1628" stroke="#00B5D8" stroke-width="1.5" />
+              <line x1="377" y1="195" x2="397" y2="195" stroke="#00B5D8" stroke-width="2" />
+              <line x1="387" y1="185" x2="387" y2="205" stroke="#00B5D8" stroke-width="2" />
+
+              <!-- Flanges -->
+              <rect x="130" y="97" width="10" height="22" rx="2" fill="#2d5a8e" stroke="#4a7ab5" stroke-width="1" />
+              <rect x="190" y="97" width="10" height="22" rx="2" fill="#2d5a8e" stroke="#4a7ab5" stroke-width="1" />
+              <rect x="300" y="97" width="10" height="22" rx="2" fill="#2d5a8e" stroke="#4a7ab5" stroke-width="1" />
+              <rect x="430" y="97" width="10" height="22" rx="2" fill="#2d5a8e" stroke="#4a7ab5" stroke-width="1" />
+              <rect x="520" y="97" width="10" height="22" rx="2" fill="#2d5a8e" stroke="#4a7ab5" stroke-width="1" />
+
+              <!-- Elbow fittings -->
+              <circle cx="140" cy="115" r="9" fill="#0d2040" stroke="#00B5D8" stroke-width="1.5" />
+              <circle cx="267" cy="115" r="9" fill="#0d2040" stroke="#ED8936" stroke-width="1.5" />
+              <circle cx="387" cy="115" r="9" fill="#0d2040" stroke="#00B5D8" stroke-width="1.5" />
+              <circle cx="507" cy="115" r="9" fill="#0d2040" stroke="#ED8936" stroke-width="1.5" />
+
+              <!-- Support hangers -->
+              <line x1="200" y1="80" x2="200" y2="100" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"
+                stroke-dasharray="3,3" />
+              <rect x="190" y="72" width="20" height="8" rx="2" fill="#1a365d" stroke="#4a7ab5" stroke-width="1" />
+
+              <line x1="350" y1="80" x2="350" y2="100" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"
+                stroke-dasharray="3,3" />
+              <rect x="340" y="72" width="20" height="8" rx="2" fill="#1a365d" stroke="#4a7ab5" stroke-width="1" />
+
+              <line x1="490" y1="80" x2="490" y2="100" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"
+                stroke-dasharray="3,3" />
+              <rect x="480" y="72" width="20" height="8" rx="2" fill="#1a365d" stroke="#4a7ab5" stroke-width="1" />
+
+              <!-- Instrument tags -->
+              <circle cx="320" cy="85" r="12" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+              <text x="320" y="89" font-family="JetBrains Mono, monospace" font-size="7" fill="rgba(255,255,255,0.4)"
+                text-anchor="middle">PI</text>
+              <line x1="320" y1="97" x2="320" y2="107" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+
+              <circle cx="450" cy="85" r="12" fill="none" stroke="rgba(0,181,216,0.3)" stroke-width="1.5" />
+              <text x="450" y="89" font-family="JetBrains Mono, monospace" font-size="7" fill="rgba(0,181,216,0.5)"
+                text-anchor="middle">TI</text>
+              <line x1="450" y1="97" x2="450" y2="107" stroke="rgba(0,181,216,0.15)" stroke-width="1" />
+
+              <!-- Dimension lines -->
+              <line x1="80" y1="270" x2="560" y2="270" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+              <line x1="80" y1="265" x2="80" y2="275" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+              <line x1="560" y1="265" x2="560" y2="275" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+              <text x="320" y="284" font-family="JetBrains Mono, monospace" font-size="9" fill="rgba(255,255,255,0.2)"
+                text-anchor="middle">PIPE RUN: HE-A01 TO HE-A09</text>
+
+              <!-- ANIMATED FLOW PARTICLES -->
+              <!-- Flow on main horizontal pipe -->
+              <circle r="4" fill="#00B5D8" opacity="0.9" filter="url(#glow)">
+                <animateMotion dur="3s" repeatCount="indefinite" calcMode="linear">
+                  <mpath href="#mainPipePath" />
+                </animateMotion>
+              </circle>
+
+              <circle r="3" fill="#ED8936" opacity="0.7" filter="url(#glow)">
+                <animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" calcMode="linear">
+                  <mpath href="#mainPipePath" />
+                </animateMotion>
+              </circle>
+
+              <!-- Paths for particle motion -->
+              <path id="mainPipePath" d="M80,108 H560" fill="none" visibility="hidden" />
+
+              <!-- Flow on secondary pipe -->
+              <circle r="3" fill="#00B5D8" opacity="0.8" filter="url(#glow)">
+                <animateMotion dur="2.5s" begin="0.8s" repeatCount="indefinite" calcMode="linear">
+                  <mpath href="#subPipePath" />
+                </animateMotion>
+              </circle>
+              <path id="subPipePath" d="M140,221 H395" fill="none" visibility="hidden" />
+
+              <!-- Vertical flow drops -->
+              <circle r="3" fill="#ED8936" opacity="0.75" filter="url(#glow)">
+                <animateMotion dur="1.8s" begin="0.3s" repeatCount="indefinite" calcMode="linear">
+                  <mpath href="#dropPath1" />
+                </animateMotion>
+              </circle>
+              <path id="dropPath1" d="M147,115 V215" fill="none" visibility="hidden" />
+
+              <circle r="3" fill="#00B5D8" opacity="0.75" filter="url(#glow)">
+                <animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite" calcMode="linear">
+                  <mpath href="#dropPath2" />
+                </animateMotion>
+              </circle>
+              <path id="dropPath2" d="M267,115 V195" fill="none" visibility="hidden" />
+
+              <!-- Status indicators bottom right -->
+              <rect x="460" y="300" width="160" height="46" rx="4" fill="rgba(0,32,69,0.6)"
+                stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+              <circle cx="475" cy="316" r="4" fill="#22c55e">
+                <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+              </circle>
+              <text x="485" y="319" font-family="JetBrains Mono, monospace" font-size="8"
+                fill="rgba(255,255,255,0.5)">SYSTEM: ONLINE</text>
+              <text x="475" y="334" font-family="JetBrains Mono, monospace" font-size="8"
+                fill="rgba(0,181,216,0.6)">ASME B31.3 · VERIFIED</text>
+
+              <!-- Corner watermark -->
+              <text x="32" y="342" font-family="Space Grotesk, sans-serif" font-size="9" fill="rgba(255,255,255,0.12)"
+                letter-spacing="1">PIPING ENGINEERING EXPERT HUB</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CAPABILITIES SECTION
+  =========================== -->
+  <section class="capabilities-section section-py" id="capabilities">
+    <div class="container">
+      <div class="cap-intro">
+        <div>
+          <span class="label-tag">Full Scope Capabilities</span>
+          <h2 class="section-heading" style="margin-top:14px;">Our Piping Engineering Capabilities</h2>
+          <div class="accent-bar"></div>
+          <p style="font-size:15px;color:var(--text-mid);line-height:1.7;">
+            We guarantee quality deliverables through our rich experience designing piping systems across multiple
+            industries — petrochemical, oil &amp; gas, pharmaceutical/biomedical, HVAC, aerospace, construction,
+            manufacturing plant, and municipal sectors — all while adhering to international codes and standards.
+          </p>
+        </div>
+        <div>
+          <img src="images/pid_standards_section.png"
+            alt="P&amp;ID piping and instrumentation diagram with ASME B31.3 and API code compliance badges"
+            title="P&amp;ID Development &amp; Technical Documentation — TMD Piping Services"
+            loading="lazy"
+            width="580" height="400"
+            style="width:100%;border-radius:var(--radius-md);border:1px solid var(--grid-line);" />
+        </div>
+      </div>
+      <div class="cap-chips">
+        <span class="cap-chip"><span class="dot"></span>3D Piping Design</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Layout — Routing &amp; Modeling</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Spool Drawings</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Orthographics</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Isometric Drawings</span>
+        <span class="cap-chip"><span class="dot"></span>Process Piping &amp; Design</span>
+        <span class="cap-chip"><span class="dot"></span>Sanitary Piping Design</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Material Selection</span>
+        <span class="cap-chip"><span class="dot"></span>Utility Piping Design</span>
+        <span class="cap-chip"><span class="dot"></span>Mechanical Piping Design</span>
+        <span class="cap-chip"><span class="dot"></span>Oil &amp; Gas Piping</span>
+        <span class="cap-chip"><span class="dot"></span>Biogas Piping Systems</span>
+        <span class="cap-chip"><span class="dot"></span>Ground Piping Systems Engineering</span>
+        <span class="cap-chip"><span class="dot"></span>As-Built Design &amp; Drafting</span>
+        <span class="cap-chip"><span class="dot"></span>Plumbing Systems Engineering</span>
+        <span class="cap-chip"><span class="dot"></span>Pipe Stress Analysis &amp; Design</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Flexibility Analysis</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Support</span>
+        <span class="cap-chip"><span class="dot"></span>Standard &amp; Custom Pipe Support Design</span>
+        <span class="cap-chip"><span class="dot"></span>Pipe Support Layouts Design &amp; Drafting</span>
+        <span class="cap-chip"><span class="dot"></span>Pipe Specifications Development</span>
+        <span class="cap-chip"><span class="dot"></span>Piping Material Specifications (PMS)</span>
+        <span class="cap-chip"><span class="dot"></span>GADs, MTOs &amp; BOMs</span>
+        <span class="cap-chip"><span class="dot"></span>Nozzle Datasheets</span>
+        <span class="cap-chip"><span class="dot"></span>P&amp;ID Development</span>
+        <span class="cap-chip"><span class="dot"></span>Preliminary Piping Layout with Nozzle Orientation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       INDUSTRIES SECTION
+  =========================== -->
+  <section class="industries-section section-py" id="industries">
+    <div class="container">
+      <div style="margin-bottom:48px;text-align:center;">
+        <span class="label-tag">Industry Expertise</span>
+        <h2 class="section-heading" style="margin-top:14px;">Industries We Serve</h2>
+        <div class="accent-bar" style="margin:0 auto;"></div>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.7;max-width:580px;margin:16px auto 0;">
+          Efficient workflows, intelligent modeling, and automated drawing production help keep your project on track
+          across every major industrial sector.
+        </p>
+      </div>
+      <div class="industry-grid" style="grid-template-columns:repeat(3,1fr);">
+        <div class="industry-card">
+          <div class="ind-icon material-symbols-outlined">local_fire_department</div>
+          <h4>Oil &amp; Gas</h4>
+          <p>Upstream, midstream, and downstream piping for refineries, platforms, and terminals per API and ASME
+            B31.4/B31.8.</p>
+        </div>
+        <div class="industry-card">
+          <div class="ind-icon material-symbols-outlined">factory</div>
+          <h4>Petrochemical &amp; Refinery</h4>
+          <p>High-pressure process piping, stress analysis, and P&amp;ID development for complex petrochemical and
+            refinery plants.</p>
+        </div>
+        <div class="industry-card">
+          <div class="ind-icon material-symbols-outlined">science</div>
+          <h4>Speciality Chemical</h4>
+          <p>Corrosion-resistant piping systems and material specifications for specialty chemical processing
+            facilities.</p>
+        </div>
+        <div class="industry-card">
+          <div class="ind-icon material-symbols-outlined">water_drop</div>
+          <h4>Water &amp; Waste Water Management</h4>
+          <p>Municipal and industrial water distribution, treatment plant routing, and wastewater system piping design.
+          </p>
+        </div>
+        <div class="industry-card">
+          <div class="ind-icon material-symbols-outlined">precision_manufacturing</div>
+          <h4>Manufacturing Industry</h4>
+          <p>Utility and process piping for manufacturing facilities, automation plants, and industrial production
+            lines.</p>
+        </div>
+        <div class="industry-card">
+          <div class="ind-icon material-symbols-outlined">bolt</div>
+          <h4>Energy &amp; Utility</h4>
+          <p>High-temperature, high-pressure piping for power generation, renewable energy, and utility infrastructure
+            per ASME B31.1.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       CTA SECTION (replaces form)
+  =========================== -->
+  <section class="cta-section section-py" id="contact">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="dot-bg-overlay"></div>
+        <div style="position:relative;z-index:2;">
+          <span class="cta-tag">Ready to Start?</span>
+          <h2>Optimize Your Next Piping Layout with Expert Engineering</h2>
+          <p>Do not leave your high-stakes piping infrastructure to chance. Our engineering team is ready to work
+            through your most complex piping challenges — from basic routing through to full stress certification and
+            fabrication packages.</p>
+          <div class="cta-trust-badges">
+            <div class="trust-badge"><span class="material-symbols-outlined">check_circle</span>ISO 9001:2015 Certified
+              Workflows</div>
+            <div class="trust-badge"><span class="material-symbols-outlined">lock</span>Secure Data &amp; NDA Compliant
+            </div>
+            <div class="trust-badge"><span class="material-symbols-outlined">public</span>Serving USA · UK · Canada ·
+              Australia</div>
+          </div>
+        </div>
+        <div class="cta-buttons" style="position:relative;z-index:2;">
+          <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener"
+            class="btn-orange" id="cta-main-btn" style="text-align:center;justify-content:center;">
+            <span class="material-symbols-outlined" style="font-size:18px;">engineering</span>
+            Request Engineering Consultation
+          </a>
+          <p class="cta-note">Response within 24 hours · No obligation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       FOOTER
+  =========================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <div class="brand-name">Piping Engineering Hub</div>
+          <div class="brand-sub">A Specialized Service · TMD</div>
+          <p>Precision piping design and engineering for EPC firms, OEMs, and PMC contractors worldwide. Code-compliant.
+            Fabrication-ready. Built to last.</p>
+          <div class="footer-phones">
+            <span>🇺🇸 +1 510 680 3390</span>
+            <span>🇬🇧 +44 33 3011 9045</span>
+            <span>🇦🇺 +61 48 999 7117</span>
+          </div>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/company/tesla-mechanical-designs" target="_blank" rel="noopener"
+              class="social-link" title="LinkedIn" aria-label="LinkedIn">in</a>
+            <a href="https://x.com/@teslamechd" target="_blank" rel="noopener" class="social-link" title="X / Twitter"
+              aria-label="X Twitter">𝕏</a>
+            <a href="https://www.instagram.com/teslamechanicaldesigns/" target="_blank" rel="noopener"
+              class="social-link" title="Instagram" aria-label="Instagram">IG</a>
+            <a href="https://www.facebook.com/teslamechanicaldesigns/" target="_blank" rel="noopener"
+              class="social-link" title="Facebook" aria-label="Facebook">FB</a>
+          </div>
+        </div>
+        <!-- Standards Column -->
+        <div class="footer-col">
+          <h4>Standards &amp; Codes</h4>
+          <ul>
+            <li><a href="#standards">ASME B31.1</a></li>
+            <li><a href="#standards">ASME B31.3</a></li>
+            <li><a href="#standards">ASME B31.4</a></li>
+            <li><a href="#standards">API 570</a></li>
+            <li><a href="#standards">EN 13480</a></li>
+            <li><a href="#standards">PED (Europe)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© Piping Engineering Hub · A Specialized Service · All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <a href="https://www.teslamechanicaldesigns.com/contact-us.php" target="_blank" rel="noopener" class="floating-cta"
+    id="floating-consult-btn" aria-label="Consult an Engineer">
+    <span class="material-symbols-outlined">engineering</span>
+    <span>Consult an Engineer</span>
+  </a>
+
+  <!-- ===========================
+       JAVASCRIPT
+  =========================== -->
+  <script>
+    // --- Sticky header shadow on scroll ---
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // --- Mobile menu ---
+    const hamburger = document.getElementById('hamburger-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileClose = document.getElementById('mobile-close');
+    hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+    mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    });
+
+    // --- Services Tabs ---
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+        tabPanels.forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        document.getElementById(target).classList.add('active');
+      });
+    });
+
+    // --- Scroll animations (Intersection Observer) ---
+    const animateEls = document.querySelectorAll('.why-card, .industry-card, .cap-chip, .service-feature-item');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    animateEls.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(24px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      observer.observe(el);
+    });
+
+    // --- Hide floating CTA at very top ---
+    const floatingCTA = document.getElementById('floating-consult-btn');
+    window.addEventListener('scroll', () => {
+      floatingCTA.style.opacity = window.scrollY > 300 ? '1' : '0';
+      floatingCTA.style.pointerEvents = window.scrollY > 300 ? 'auto' : 'none';
+    });
+    floatingCTA.style.opacity = '0';
+    floatingCTA.style.transition = 'opacity 0.4s ease';
+  </script>
+</body>
+
+</html>
